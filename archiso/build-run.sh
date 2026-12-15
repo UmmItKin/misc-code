@@ -27,7 +27,7 @@ if [[ $ans == [Yy]* ]]; then
 fi
 
 mkdir -p "$dir/output" "$dir/work"
-sudo mkarchiso -v -w "$dir/work" -o "$dir/output" "$dir"
+mkarchiso -v -w "$dir/work" -o "$dir/output" "$dir"
 
 read -rp "Test out the iso? [y/n] " ans
 if [[ $ans == [Yy]* ]]; then
